@@ -16,7 +16,7 @@ End Time: 12:45 am
 
 ### Decisions
 
-- Our team has decided to use HTML, CSS, and PHP for this project.
+- Our team has decided to use HTML, CSS, JS, and PHP for this project.
 - For documentation, we will use Markdown.
 - The tools we will use are Google Docs, Visual Studio Code, GitHub, Slack, and Trello.
 
