@@ -1,6 +1,6 @@
 ### Date/Location
 
-## 18-Aug-23 / Slack
+18-Aug-23 / Slack
 
 Start Time: 10:30 pm
 
