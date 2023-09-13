@@ -1,4 +1,4 @@
-### Date/Location: 18-Aug-23 / Slack
+### Date/Location: # 18-Aug-23 / Slack
 
 ### Information Updates/Reminders 
 - The project will run for 6-8 weeks.
