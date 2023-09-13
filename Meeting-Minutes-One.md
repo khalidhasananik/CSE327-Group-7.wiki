@@ -8,8 +8,8 @@ End Time: 12:45 am
 
 ### Attendees
 
-- Sumaiya Binte Rafiq (SBR)
 - Benzamin Yasir Siam (BYS)
+- Sumaiya Binte Rafiq (SBR)
 - Hossain Arfan Rion (HAR)
 - Jannatul Kabir (JK)
 - Khalid Hasan (KH)
