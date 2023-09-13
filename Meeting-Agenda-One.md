@@ -1,4 +1,4 @@
-### Date/Location: 
+### Date/Location
 18-Aug-23 / Slack
 
 ### Information Updates/Reminders 
