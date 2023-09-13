@@ -1,10 +1,10 @@
 ### Date/Location
 
-18-Aug-23 / Slack
+## 18-Aug-23 / Slack
 
 Start Time: 10:30 pm
 
-End Time: 12:45 pm
+End Time: 12:45 am
 
 ### Attendees
 
