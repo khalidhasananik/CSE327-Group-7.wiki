@@ -25,4 +25,4 @@ End Time: 12:15 am
 | ----------------------- | ------------------- | ---------- |
 | SRS outline             | SBR, JK             | 21-aug-23  |
 | SRS description         | BYS, HAR            | 21-aug-23  |
-| SRS requirements        | SBR, JK             | 21-aug-23  |
+| SRS requirements        | KH                  | 21-aug-23  |
