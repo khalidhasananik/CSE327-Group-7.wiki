@@ -17,7 +17,8 @@ A coding standard is a set of rules and guidelines for writing code. It defines 
 * Whitespace
 * Error handling
 
-![example](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/57082116-4532-42d8-98b8-077477ed795a)
+![example](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/abbbd94f-625a-4dec-8010-5baab2c9c4c1)
+
 
 
 
