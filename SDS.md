@@ -1,5 +1,6 @@
 | Use Case Name: Sign Up |
 | ------------- |
+
 ACTOR: USER   
 
 Scenario:
