@@ -1,6 +1,6 @@
 | Use Case Name: Sign Up |
 | ------------- |
-| ACTOR: USER   |
+ACTOR: USER   
 
 Scenario:
    - The user opens the application or website.
