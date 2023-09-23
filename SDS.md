@@ -3,18 +3,31 @@
 
 ```mermaid
 sequenceDiagram
-    participant User
-    participant System
-    User->>Application/Website: Open Application/Website
-    User->>Application/Website: Select "Sign Up"
-    Application/Website->>User: Present Sign-up Form
-    User->>Application/Website: Submit Sign-up Form
-    Application/Website->>System: Validate User Credentials
-    alt Validation Succeeds
-        System->>Application/Website: Log User In
-        Application/Website->>User: Grant Access to Profile and Features
-    else Validation Fails
-        System->>Application/Website: Display Error Message
-        Application/Website->>User: Prompt User to Re-enter Information
-    end
+    autonumber
+    actor U as User
+    participant S as System
+    U->>S: Log into the website
+    activate U
+    activate S
+        S->>S: Activate User's session
+        U->>S: Select a program for feedback
+        U->>S: Choose "Give Feedback" option
+        alt User is not logged in
+            S->>U: Prompt to log in
+        else User is logged in
+            S->>U: Display feedback form with rating and comments fields
+            U->>S: Provide feedback (rating and comments)
+            U->>S: Submit feedback
+            S->>S: Save feedback data
+            activate S
+                alt Feedback saved successfully
+                    S->>U: Notify that feedback has been successfully submitted
+                else Issues with the server
+                    S->>U: Notify about server issues, feedback not saved
+                end
+            deactivate S
+        end
+        S->>S: Deactivate User's session
+    deactivate S
+    deactivate U
 ```
