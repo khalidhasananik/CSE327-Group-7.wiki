@@ -64,3 +64,34 @@ sequenceDiagram
     deactivate User
     deactivate System
 ```
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant System
+    User->>System: Log into the Admin Panel
+    activate User
+    activate System
+    User->>System: Navigate to "Members" or "Employees" section
+    User->>System: System displays a list of all members/employee details
+    User->>System: Manager selects one of the following options: Edit or Delete
+    alt Edit selected
+        User->>System: Manager selects a member/employee record to edit
+        alt Edit successful
+            User->>System: Update or modify member/employee details
+            System-->>User: Confirm successful update
+        else Edit unsuccessful
+            System-->>User: Notify Manager about the editing error
+        end
+    else Delete selected
+        alt Delete successful
+            User->>System: Delete member/employee record
+            System-->>User: Confirm successful deletion
+        else Delete unsuccessful
+            System-->>User: Notify Manager about the deletion error
+        end
+    end
+    deactivate User
+    deactivate System
+```
