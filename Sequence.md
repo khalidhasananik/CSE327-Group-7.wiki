@@ -21,3 +21,24 @@ sequenceDiagram
     deactivate U
     deactivate S
 ```
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor E as User
+    participant S as System
+    E->>S: Log into the Admin Panel
+    activate E
+    activate S
+    E->>S: Navigate to "Reservations" section
+    E->>S: System retrieves and displays a list of reservations
+    alt Reservations exist
+        E->>S: Filter or sort reservations list (by date, reservation type, etc.)
+        E->>S: Select a reservation
+        S->>S: Display detailed reservation information (date, time, name, phone number)
+    else No reservations
+        S-->>E: Inform the User that there are no reservations to view
+    end
+    deactivate E
+    deactivate S
+```
