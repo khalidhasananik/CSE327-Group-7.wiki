@@ -42,3 +42,25 @@ sequenceDiagram
     deactivate E
     deactivate S
 ```
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant System 
+    User->>System: Logs into the system
+    activate User
+    activate System
+    User->>System: Navigates to "Members" section
+    User->>System: Select "Edit" option for a customer
+    User->>System: Enter discount details 
+    User->>System: Review the discount information
+    alt Discount details are valid
+        User->>System: Confirm and save the new discount
+        System-->>User: Show success message
+    else Discount details are invalid
+        System-->>User: Notify the User about invalid discount details
+    end
+    deactivate User
+    deactivate System
+```
