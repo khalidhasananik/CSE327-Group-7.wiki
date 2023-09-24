@@ -1,6 +1,5 @@
 ## USE CASE DIAGRAM
-![Use Case Diagram (2)](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/05a35e6b-0a80-4f14-bdd7-ae0eb8e5042b)
-
+![Untitled Workspace (1)](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/ad45016d-2197-4a16-b945-8bc84d5d0fd2)
 
 ## EXPANDED USE CASES
 
