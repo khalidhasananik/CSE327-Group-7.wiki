@@ -515,4 +515,6 @@ sequenceDiagram
 ## CLASS DIAGRAM
 ![some](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/35c29005-9ae6-4e0c-8ab7-dee4e2b8dcd2)
 
+### For a better view, check out the PDF.
 
+[class diagram.pdf](https://github.com/khalidhasananik/CSE327-Group-7/files/12709545/class.diagram.pdf)
