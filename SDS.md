@@ -370,3 +370,146 @@
 
 - If the User is not logged in, the System prompts the User to log in before they can view feedback.
 - If no feedback is available to display, the System informs the User that there is no feedback to view.
+
+## SEQUENCE DIAGRAM
+
+### Khalid(Use Case : Give Feedback)
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant S as System
+    U->>S: Log into the website
+    activate U
+    activate S
+        S->>S: Activate User's session
+        U->>S: Select a site for feedback
+        U->>S: Choose "Give Feedback" option
+        alt User is not logged in
+            S->>U: Prompt to log in
+        else User is logged in
+            S->>U: Display feedback form with rating and comments fields
+            U->>S: Provide feedback (rating and comments)
+            U->>S: Submit feedback
+            S->>S: Save feedback data
+            activate S
+                alt Feedback saved successfully
+                    S->>U: Notify that feedback has been successfully submitted
+                else Issues with the server
+                    S->>U: Notify about server issues, feedback not saved
+                end
+            deactivate S
+        end
+        S->>S: Deactivate User's session
+    deactivate S
+    deactivate U
+```
+
+### Benzamin(Use Case : Get Workout Plans)
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant S as System
+    U->>S: Select "Gym" page in the website
+    activate U
+    activate S
+    U->>S: Scroll down to 'Workout Advisor' option
+    U->>S: Provide name, age, and gender
+    U->>S: Click on the next button
+    alt Data provided
+        U->>S: Provide height, weight, and preferred activity
+        U->>S: Click on the generate button
+        S->>S: Evaluate user data and generate a workout plan
+        S-->>U: Display the newly created workout plan
+        U->>S: Review the generated workout plan
+    else Data not provided
+        U->>S: System asks for all details (name, age, gender, height, weight, preferred activity)
+    end
+    deactivate U
+    deactivate S
+```
+
+### Rion(Use Case : View Reservations) 
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor E as User
+    participant S as System
+    E->>S: Log into the Admin Panel
+    activate E
+    activate S
+    E->>S: Navigate to "Reservations" section
+    E->>S: System retrieves and displays a list of reservations
+    alt Reservations exist
+        E->>S: Filter or sort reservations list (by date, reservation type, etc.)
+        E->>S: Select a reservation
+        S->>S: Display detailed reservation information (date, time, name, phone number)
+    else No reservations
+        S-->>E: Inform the User that there are no reservations to view
+    end
+    deactivate E
+    deactivate S
+```
+
+### Juthi(Use Case : Add Discount) 
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant System
+    User->>System: Logs into the system
+    activate User
+    activate System
+    User->>System: Navigates to "Members" section
+    User->>System: Select "Edit" option for a customer
+    User->>System: Enter discount details
+    User->>System: Review the discount information
+    alt Discount details are valid
+        User->>System: Confirm and save the new discount
+        System-->>User: Show success message
+    else Discount details are invalid
+        System-->>User: Notify the User about invalid discount details
+    end
+    deactivate User
+    deactivate System
+```
+
+### Sumaiya(Use Case : Manage Member / Employee details) 
+
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant System
+    User->>System: Log into the Admin Panel
+    activate User
+    activate System
+    User->>System: Navigate to "Members" or "Employees" section
+    User->>System: System displays a list of all members/employee details
+    User->>System: Manager selects one of the following options: Edit or Delete
+    alt Edit selected
+        User->>System: Manager selects a member/employee record to edit
+        alt Edit successful
+            User->>System: Update or modify member/employee details
+            System-->>User: Confirm successful update
+        else Edit unsuccessful
+            System-->>User: Notify Manager about the editing error
+        end
+    else Delete selected
+        alt Delete successful
+            User->>System: Delete member/employee record
+            System-->>User: Confirm successful deletion
+        else Delete unsuccessful
+            System-->>User: Notify Manager about the deletion error
+        end
+    end
+    deactivate User
+    deactivate System
+```
+
