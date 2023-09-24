@@ -512,4 +512,6 @@ sequenceDiagram
     deactivate User
     deactivate System
 ```
+## CLASS DIAGRAM
+![lLJBJiCm4BpxAqov05KF1CweK5u7YgeY](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/6cfa0127-e003-47db-a4a9-4f827492e502)
 
