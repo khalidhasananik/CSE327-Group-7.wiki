@@ -1,5 +1,6 @@
 ## USE CASE DIAGRAM
-![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/2b034033-6eb6-40ce-ad56-7cc037f194c5)
+![Use Case Diagram](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/304ad48b-3cd9-4996-8aa3-813325930ad3)
+
 
 ## EXPANDED USE CASES
 
@@ -373,7 +374,7 @@
 
 ## SEQUENCE DIAGRAM
 
-### Khalid(Use Case : Give Feedback)
+### Khalid (Use Case: Give Feedback)
 
 ```mermaid
 sequenceDiagram
@@ -406,7 +407,7 @@ sequenceDiagram
     deactivate U
 ```
 
-### Benzamin(Use Case : Get Workout Plans)
+### Benzamin (Use Case: Get Workout Plans)
 
 ```mermaid
 sequenceDiagram
@@ -432,7 +433,7 @@ sequenceDiagram
     deactivate S
 ```
 
-### Rion(Use Case : View Reservations) 
+### Rion (Use Case: View Reservations) 
 
 ```mermaid
 sequenceDiagram
@@ -455,7 +456,7 @@ sequenceDiagram
     deactivate S
 ```
 
-### Juthi(Use Case : Add Discount) 
+### Juthi (Use Case: Add Discount) 
 
 ```mermaid
 sequenceDiagram
@@ -479,7 +480,7 @@ sequenceDiagram
     deactivate System
 ```
 
-### Sumaiya(Use Case : Manage Member / Employee details) 
+### Sumaiya (Use Case: Manage Member/Employee details) 
 
 
 ```mermaid
