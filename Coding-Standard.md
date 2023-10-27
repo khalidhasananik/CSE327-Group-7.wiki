@@ -12,6 +12,7 @@ A coding standard is a set of rules and guidelines for writing code. It defines 
 ## HTML coding standards
 
 ### HTML Structure
+
 * Use consistent indentation for readability.
 ![code](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/ed857c08-a1d9-4cca-b087-ac84aa18d45e)
 
