@@ -56,7 +56,28 @@ A coding standard is a set of rules and guidelines for writing code. It defines 
 Use relative units for font sizes and dimensions.
 ![code7](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/6d025fcd-d28e-417d-b312-03ba4d21c64e)
 
+## JavaScript Coding Standard 
 
+### Naming Conventions
+* Use meaningful and descriptive variable and function names in camelCase.
+![code8](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/ffa23681-acb7-41e3-9154-ac2ef1f329eb)
+
+### Variable Declarations
+
+* Use `const` by default.
+* Use `let` only when you need to reassign the variable.
+* Avoid using `var.`
+![code9](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/a3e8093c-de4e-49f1-af43-b256bce3be96)
+
+### Function Declarations
+* Use function expressions or arrow functions for defining functions.
+![code10](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/bb02b376-fb33-4eaf-9b27-1ca0bae68bae)
+
+### Comments
+* Add comments for complex or non-obvious code.
+* Use `//` for single-line comments and `/* ... */`
+![code11](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/343c5ac2-3637-4285-b341-71cd63122678)
+ for multi-line comments.
 
 
 
