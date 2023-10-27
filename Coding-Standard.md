@@ -88,10 +88,10 @@ Use relative units for font sizes and dimensions.
 ### Comments
 
 * Add comments for complex or non-obvious code.
-* Use `//` for single-line comments and `/* ... */`
+* Use `//` for single-line comments and `/* ... */` for multi-line comments.
 
 ![code11](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/343c5ac2-3637-4285-b341-71cd63122678)
- for multi-line comments.
+
 
 
 
