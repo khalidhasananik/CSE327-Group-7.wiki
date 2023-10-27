@@ -29,8 +29,8 @@ A coding standard is a set of rules and guidelines for writing code. It defines 
 
 ### Whitespace and Line Breaks
 
-** Use line breaks between block-level elements.
-** Minimize white spaces within inline elements.
+* Use line breaks between block-level elements.
+* Minimize white spaces within inline elements.
 ![code3png](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/dc598095-d240-44b9-b225-ecc3dcb4fd25)
 
 
