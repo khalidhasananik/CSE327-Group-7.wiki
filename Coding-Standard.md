@@ -66,7 +66,7 @@ Use relative units for font sizes and dimensions.
 
 * Use `const` by default.
 * Use `let` only when you need to reassign the variable.
-* Avoid using `var.`
+* Avoid using `var`.
 ![code9](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/a3e8093c-de4e-49f1-af43-b256bce3be96)
 
 ### Function Declarations
