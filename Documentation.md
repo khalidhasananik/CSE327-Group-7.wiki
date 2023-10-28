@@ -1,1 +1,21 @@
-### ....
+# Documentation Tool - JSDOC
+
+## How to install
+
+- Open your VScode terminal and type `npm install -g jsdoc'
+
+## How to run
+
+- Open your terminal once again and type `jsdoc yourfile.js`
+
+## Example of JSDOC documentation 
+
+![code](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/86abd711-a881-44f9-ade1-fffdcea04934)
+
+## Output 
+
+- JSDOC creates an OUT folder, and inside the folder, there's an HTML file that contains all the information on the documented code
+
+![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/03015a21-843d-487f-a9c6-610bbcc97133)
+
+
