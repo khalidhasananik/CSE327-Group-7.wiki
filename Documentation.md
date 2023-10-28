@@ -6,7 +6,7 @@
 
 ## How to run
 
-- Open your terminal once again and type `jsdoc yourfile.js`
+- After writing proper JSDOC comments open your terminal once again and type `jsdoc yourfile.js`
 
 ## Example of JSDOC documentation 
 
