@@ -2,7 +2,7 @@
 
 ## How to install
 
-- Open your VScode terminal and type `npm install -g jsdoc'
+- Open your VScode terminal and type `npm install -g jsdoc`
 
 ## How to run
 
