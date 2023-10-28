@@ -18,4 +18,13 @@
 
 ![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/03015a21-843d-487f-a9c6-610bbcc97133)
 
+# Inline Documnetation 
+
+## HTML Documentation 
+
+![code2](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/b403bd09-bc5d-466e-8a28-340d386082de)
+
+## CSS Documentation
+
+![code3](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/ac2e6ebb-9a14-43e2-8c9d-266565bd48f5)
 
