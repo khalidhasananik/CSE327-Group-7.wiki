@@ -14,7 +14,7 @@
 
 ## Output 
 
-- JSDOC creates an OUT folder, and inside the folder, there's an HTML file that contains all the information on the documented code
+- JSDOC creates an OUT folder, and inside the folder, there's an HTML file that contains all the information on the documented code.
 
 ![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/03015a21-843d-487f-a9c6-610bbcc97133)
 
