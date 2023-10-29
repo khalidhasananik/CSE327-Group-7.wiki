@@ -33,9 +33,10 @@ Getting Started
 
 ## Writing Unit Tests
 
-- The naming convention for test files is as follows: *.test.js or *.spec.js. For example, index.test.js contains tests for index.js.
+- The naming convention for test files is as follows: `test.js` or `spec.js.` For example, `index.test.js` contains tests for `index.js.`
 
 ## Creating a Test
+
 - In the test file, import the module you want to test and Jest functions.
 
 ## javascript
