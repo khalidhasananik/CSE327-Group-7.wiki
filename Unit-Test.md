@@ -44,9 +44,13 @@ We use Jest to run unit tests. To run the tests, use the following command:
   expect(myFunction.add(2, 3)).toBe(5);
 });`
 
+![code4](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/65701e22-c87a-40db-bf8f-124d78e0edcd)
+
 ## Running Tests
 
 Once you've written your tests, you can run them using the `jest` command, as mentioned earlier.
+
+![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/fee86245-cde5-4e32-adf2-12f21f360442)
 
 ## Conclusion
 
