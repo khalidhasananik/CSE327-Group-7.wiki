@@ -16,12 +16,12 @@ Getting Started
 
 ## shell
 
-`cd your-project-directory`
+cd your-project-directory
 `npm i jest-cli -g` and `npm install`
 
 ## Running Unit Tests
 
-- We use Jest to run unit tests. To run the tests, use the following command:
+We use Jest to run unit tests. To run the tests, use the following command:
 
 ## shell
 
