@@ -16,8 +16,8 @@ Getting Started
 
 ## shell
 
-cd your-project-directory
-`npm i jest-cli -g` and `npm install`
+- cd your-project-directory 
+- `npm i jest-cli -g` and `npm install`
 
 ## Running Unit Tests
 
