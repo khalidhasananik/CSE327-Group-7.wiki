@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-This document overviews the architectural model implemented for the "Starbase" project, a web-based platform offering lifestyle services. The architectural model resembles a layered approach and encompasses the UI, frontend, backend, data access, and database layers.
+This document overviews the layered architectural model implemented for the "Starbase" project, a web-based platform offering lifestyle services. The architectural model resembles a layered approach and encompasses the UI, frontend, backend, data access, and database layers.
 
 ## 2. Architectural Overview
 
