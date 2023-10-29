@@ -18,7 +18,7 @@
 
 ![image](https://github.com/khalidhasananik/CSE327-Group-7/assets/83982215/03015a21-843d-487f-a9c6-610bbcc97133)
 
-# Inline Documnetation 
+# Inline Documentation 
 
 ## HTML Documentation 
 
