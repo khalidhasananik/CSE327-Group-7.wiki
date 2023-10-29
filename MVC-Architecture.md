@@ -1,4 +1,4 @@
-## Model-View-Controller (MVC) architecture of Starbase 
+## Model-View-Controller (MVC) architecture of STARBASE
 
 - The Model-View-Controller (MVC) architecture is a design pattern commonly used in software development to separate an application into three interconnected components (Model, View, Controller). This separation helps in managing complexity, improving maintainability, and enabling parallel development of different parts of the application. The MVC architecture is often used in web and desktop applications.
 
